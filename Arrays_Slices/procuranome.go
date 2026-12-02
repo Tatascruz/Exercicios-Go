@@ -3,7 +3,7 @@ package main
 import "fmt"
 
 func main() {
-	nomes := []string{"Anna", "Tete", "Jk", "Jimin"}
+	nomes := []string{"Flavia", "Laura", "Jk", "Jimin"}
 	procurar := "Jimin"
 	encontrado := false
 

@@ -10,7 +10,7 @@ func main() {
 		if notas[i] >= 7 {
 			fmt.Println("Nota", notas[i], "- Aprovado")
 		} else if notas[i] >= 5 {
-			fmt.Println("Notas", notas[i], "- Recuperação")
+			fmt.Println("Nota", notas[i], "- Recuperação")
 		} else {
 			fmt.Println("Nota", notas[i], "- Reprovado")
 		}
