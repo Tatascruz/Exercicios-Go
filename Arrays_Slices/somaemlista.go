@@ -7,7 +7,7 @@ func main() {
 	soma := 0
 
 	for _, num := range numeros {
-		if num%2 != 0 { // verifica se é par ímpar
+		if num%2 != 0 { // verifica se é ímpar
 			soma += num
 
 		}
