@@ -7,7 +7,7 @@ func main() {
 		if i%2 == 0 {
 			fmt.Println(i, "é par")
 		} else {
-			fmt.Println(i, "é impar")
+			fmt.Println(i, "é ímpar")
 		}
 	}
 }
