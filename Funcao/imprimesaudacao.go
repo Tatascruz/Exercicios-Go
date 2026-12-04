@@ -7,7 +7,7 @@ func saudacao(nome string) {
 }
 
 func main() {
-	saudacao("TATA")
-	saudacao("ANNA")
-	saudacao("THAY")
+	saudacao("MARIA")
+	saudacao("FLAVIA")
+	saudacao("LAURA")
 }

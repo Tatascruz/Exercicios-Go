@@ -6,7 +6,7 @@ func parOuImpar(n int) string {
 	if n%2 == 0 {
 		return "par"
 	}
-	return "impar"
+	return "ímpar"
 }
 
 func main() {
