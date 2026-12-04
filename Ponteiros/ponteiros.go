@@ -10,10 +10,10 @@ func main() {
 
 	i := 1
 	fmt.Println("Valor inicial:", i)
-	fmt.Println("Valor end de memória: ", &i) // &var -> apontando para o end de memória
+	fmt.Println("Endendereço de memória de i: ", &i)
 
-	a := &i
-	fmt.Println("Variavel a:", a)
-	fmt.Println("Variavel a:", *a) // Quando uso *, estamos falando do endereço! E não do valor
-	fmt.Println("Variavel a:", &a)
+	a := &i // a guarda o endereço de i
+	fmt.Println("Endereço guardado em a:", a)
+	fmt.Println("Valor naquele endereço (*a):", *a) // * traz o VALOR guardado no endereço
+	fmt.Println("Endereço da própria variável a (&a):", &a)
 }
