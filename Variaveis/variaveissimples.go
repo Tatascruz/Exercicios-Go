@@ -3,11 +3,11 @@ package main
 import "fmt"
 
 func main() {
-	var nome string = "Tata"
-	var idade int = 39
+	var nome string = "Maria"
+	var idade int = 30
 	var cidade string = "Campinas"
 	var gostaDeProgramacao bool = true
 
-	fmt.Println("Meu nome é", nome, ", tenho", idade, "e nasci na cidade de", cidade)
+	fmt.Printf("Meu nome é %s, tenho %d anos e nasci na cidade de %s.\n", nome, idade, cidade)
 	fmt.Println("Gosto de programação?", gostaDeProgramacao)
 }

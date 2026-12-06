@@ -9,5 +9,7 @@ func main() {
 	fmt.Println("Soma:", a+b)
 	fmt.Println("Subtração:", a-b)
 	fmt.Println("Multiplicação:", a*b)
-	fmt.Println("Divisão:", a/b)
+	fmt.Println("Divisão inteira:", a/b)
+	fmt.Println("Resto:", a%b)
+	fmt.Println("Divisão com decimais:", float64(a)/float64(b))
 }
