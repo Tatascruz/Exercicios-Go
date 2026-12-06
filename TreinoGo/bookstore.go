@@ -39,11 +39,11 @@ func main() {
 	fmt.Println("\n== Comparação de Antiguidade ==")
 
 	if meuLivro.AnoPublicado < outroLivro.AnoPublicado {
-		fmt.Printf("O livro main antigo é '%s', publicado em %d.\n", meuLivro.Titulo, meuLivro.AnoPublicado)
+		fmt.Printf("O livro mais antigo é '%s', publicado em %d.\n", meuLivro.Titulo, meuLivro.AnoPublicado)
 	} else if outroLivro.AnoPublicado < meuLivro.AnoPublicado {
 		fmt.Printf("O livro mais antigo é '%s', publicado em %d.\n", outroLivro.Titulo, outroLivro.AnoPublicado)
 	} else {
-		fmt.Println("Os livros foram publiacdos no mesmo ano.")
+		fmt.Println("Os livros foram publiacados no mesmo ano.")
 
 	}
 

@@ -2,7 +2,7 @@ package main
 
 import "fmt"
 
-func CalculateYars(humanYears int) (int, int, int) {
+func CalculateYears(humanYears int) (int, int, int) {
 	catYears := 0
 	dogYears := 0
 
@@ -21,7 +21,7 @@ func CalculateYars(humanYears int) (int, int, int) {
 }
 func main() {
 	humanAge := 23
-	h, c, d := CalculateYars(humanAge)
+	h, c, d := CalculateYears(humanAge)
 	fmt.Println("Idade Humana:", h)
 	fmt.Println("Idade de gato:", c)
 	fmt.Println("Idade de cachorro:", d)

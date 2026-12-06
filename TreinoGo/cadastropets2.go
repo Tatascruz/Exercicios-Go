@@ -16,7 +16,7 @@ func cadastrarPet() Pet {
 	fmt.Print("Digite a idade do Pet: ")
 	fmt.Scanln(&p.Idade)
 
-	fmt.Print("DIgite o tipo do Pet: ")
+	fmt.Print("Digite o tipo do Pet: ")
 	fmt.Scanln(&p.Tipo)
 
 	return p

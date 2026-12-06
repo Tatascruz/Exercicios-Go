@@ -23,7 +23,7 @@ func (c *Conta) Sacar(valor float64) bool {
 		fmt.Printf("Saque de R$ %.2f realizado com sucesso.\n", valor)
 		return true
 	}
-	fmt.Println("Erro: Saque não realizado. Saldo insufuciente ou valor inválido")
+	fmt.Println("Erro: Saque não realizado. Saldo insuficiente ou valor inválido")
 	return false
 }
 
@@ -42,6 +42,6 @@ func main() {
 	minhaConta.Sacar(50.00)
 
 	fmt.Println("\n--- Saldo Final ---")
-	fmt.Printf("Conta %d (Titular: %s) : R$ %.2f\n", minhaConta.Numero, minhaConta.Titular, minhaConta.Saldo)
+	fmt.Printf("Conta %d (Titular: %s): R$ %.2f\n", minhaConta.Numero, minhaConta.Titular, minhaConta.Saldo)
 
 }
