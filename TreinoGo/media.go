@@ -10,6 +10,6 @@ func main() {
 	var soma float64 = nota1 + nota2 + nota3
 	media := soma / 3.0
 
-	fmt.Printf("A média das notas é: %.2f", media)
+	fmt.Printf("A média das notas é: %.2f\n", media)
 
 }
