@@ -3,12 +3,11 @@ package main
 import "fmt"
 
 func saudar(nome string) string {
-	var mensagem = "Olá," + nome + ",bem-vinda ao Go!"
-	return mensagem
+	return fmt.Sprintf("Olá, %s! Bem-vinda ao Go!", nome)
 }
 
 func main() {
-	var nomeUsuario = "Tata"
+	var nomeUsuario = "Maria"
 	saudacaoFinal := saudar(nomeUsuario)
 	fmt.Println(saudacaoFinal)
 }

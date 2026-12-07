@@ -23,7 +23,7 @@ func main() {
 	testList := []string{"I", "Number", "Kiss", "Dog", "Bless", "Age"}
 	allParts := PartList(testList)
 
-	fmt.Println("Divisões possíveis:\n")
+	fmt.Println("Divisões possíveis:")
 	for _, pair := range allParts {
 		fmt.Printf("[%s, %s]\n", pair[0], pair[1])
 	}
