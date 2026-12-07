@@ -16,5 +16,5 @@ func main() {
 
 	}
 
-	fmt.Println(fmt.Sprintf("%s %s", evenLetters, oddLetters))
+	fmt.Printf(fmt.Sprintf("%s %s\n", evenLetters, oddLetters))
 }
