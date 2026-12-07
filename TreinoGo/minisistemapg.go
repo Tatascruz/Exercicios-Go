@@ -13,7 +13,7 @@ type Dinheiro struct{}
 
 // Implementações dos métodos
 func (c CartaoCredito) Calcular(valor float64) float64 {
-	return valor * 1.05 // 5% de desconto
+	return valor * 1.05 // 5% de taxa
 }
 
 func (d Dinheiro) Calcular(valor float64) float64 {

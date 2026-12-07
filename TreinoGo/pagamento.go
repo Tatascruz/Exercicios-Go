@@ -17,7 +17,7 @@ func (c CartaoCredito) Pagar(valor float64) {
 }
 
 func (d Dinheiro) Pagar(valor float64) {
-	fmt.Printf("Pagemento de R$ %.2f feito em dinheiro\n", valor)
+	fmt.Printf("Pagamento de R$ %.2f feito em dinheiro\n", valor)
 }
 
 func main() {

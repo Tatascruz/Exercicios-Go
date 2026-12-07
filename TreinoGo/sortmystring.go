@@ -16,7 +16,7 @@ func SortMyString(word string) string {
 
 }
 func main() {
-	word := ("TataSiqueiraCruz")
+	word := ("MariaSilvaSantos")
 	result := SortMyString(word)
 	fmt.Println(result)
 
