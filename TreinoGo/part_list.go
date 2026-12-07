@@ -27,11 +27,11 @@ func main() {
 	input, _ := reader.ReadString('\n')
 	input = strings.TrimSpace(input)
 
-	words := strings.Split(input, " ")
+	words := strings.Fields(input)
 
 	allParts := PartList(words)
 
-	fmt.Println("\nDivisões possíveis:\n")
+	fmt.Println("\nDivisões possíveis:")
 	for _, pair := range allParts {
 		fmt.Printf("(%s, %s)\n", pair[0], pair[1])
 	}

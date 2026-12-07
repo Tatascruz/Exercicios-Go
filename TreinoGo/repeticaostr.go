@@ -15,6 +15,6 @@ func repeatStr(n int, word string) string {
 func main() {
 	word := repeatStr(50, "BTS")
 
-	fmt.Printf(word)
+	fmt.Println(word)
 
 }
